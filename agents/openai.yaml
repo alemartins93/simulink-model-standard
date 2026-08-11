@@ -1,0 +1,7 @@
+interface:
+  display_name: "Simulink Model Standard"
+  short_description: "Build clean, native-block Simulink models"
+  default_prompt: "Use $simulink-model-standard to create or revise this Simulink model and verify full compliance with the standard."
+
+policy:
+  allow_implicit_invocation: true
