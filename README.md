@@ -1,28 +1,32 @@
 # Simulink Model Standard
 
-A reusable Codex skill for creating, editing, reviewing, and documenting MATLAB/Simulink models with a consistent engineering and presentation standard.
+A reusable agent skill for creating, editing, reviewing, and documenting MATLAB/Simulink models with a consistent engineering readability and presentation standard.
 
-The skill requires native Simulink blocks, separate initialization scripts, transparent calculations, disciplined left-to-right layouts, readable subsystem and signal names, standardized port colors, and evidence-based validation.
+The standard prioritizes reading every sheet like a book (left to right, top to bottom), meaningful `<name>_<unit>` naming, cyan Inports and orange Outports, light-blue solid-border `Inputs` / `Calculation` / `Outputs` Simulink Areas (including `FCClib` drawing-page margins), portrait block proportions, zero signal-line bending or overlapping via disciplined `Goto`/`From` routing, virtual-subsystem modularization, explanatory text boxes, transparent native-block equations, and evidence-based validation.
 
 ## Installation
 
-Clone the repository into your personal Codex skills directory:
+### Antigravity (Project-Scoped or Global)
+
+```powershell
+# Project-scoped (checked into a workspace)
+git clone https://github.com/alemartins93/simulink-model-standard.git ".\.agents\skills\simulink-model-standard"
+
+# Global on this computer
+git clone https://github.com/alemartins93/simulink-model-standard.git "$env:USERPROFILE\.gemini\config\skills\simulink-model-standard"
+```
+
+### Codex
 
 ```powershell
 git clone https://github.com/alemartins93/simulink-model-standard.git "$env:USERPROFILE\.codex\skills\simulink-model-standard"
 ```
 
-Start a new Codex task after installation so the skill is discovered.
+Start a new session after installation so the skill is discovered.
 
 ## Usage
 
-Codex should apply the skill automatically whenever a task creates, edits, generates, refactors, reviews, validates, or documents a Simulink model or a MATLAB script that builds one.
-
-It can also be invoked explicitly with:
-
-```text
-$simulink-model-standard
-```
+The agent applies the skill automatically whenever a task creates, edits, generates, refactors, reviews, validates, or documents a Simulink model or a MATLAB script that builds one.
 
 ## Repository contents
 
